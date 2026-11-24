@@ -1,0 +1,22 @@
+# Local Terraform working directory (provider binaries)
+.terraform/
+
+# State files contain account IDs, resource IDs and sometimes secrets
+*.tfstate
+*.tfstate.*
+
+# Variable files often hold credentials
+*.tfvars
+*.tfvars.json
+
+# Crash logs and override files
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
